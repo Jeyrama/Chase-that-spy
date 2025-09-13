@@ -34,3 +34,9 @@ function findRoutes(routes) {
 }
 
 // or
+
+function findRoutes(routes) {
+  const arr = routes.reduce((a,c) => a.concat(c),[]);
+  const startValue = routes.find(e => arr.indexOf(e[0])==arr.lastIndexOf(e[0]));
+  return routes.slice(1).reduce((a,c,i) => a.concat(routes.find(e => e[0]==a[a.length-1])[1]),startValue).join(', ');
+}
