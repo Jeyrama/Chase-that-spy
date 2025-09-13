@@ -32,3 +32,5 @@ function findRoutes(routes) {
   while(rs.length<=routes.length) rs.push(start=r[start])
   return rs.join(", ")
 }
+
+// or
